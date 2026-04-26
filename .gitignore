@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+*.key
+*.pem
+credentials.json
+
+# Models
+*.bin
+*.ftz
+*.vec
+
+# Audio files
+*.wav
+*.mp3
+*.ogg
+*.flac
+recordings/
+audio/
+
+# Logs
+*.log
+*.jsonl
+logs/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
